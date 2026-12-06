@@ -1730,7 +1730,7 @@ __metadata:
   languageName: node
   linkType: hard
 
-"ansi-styles@npm:^4.0.0, ansi-styles@npm:^4.1.0":
+"ansi-styles@npm:^4.0.0":
   version: 4.3.0
   resolution: "ansi-styles@npm:4.3.0"
   dependencies:
@@ -1996,16 +1996,6 @@ __metadata:
   languageName: node
   linkType: hard
 
-"chalk@npm:3.0.0":
-  version: 3.0.0
-  resolution: "chalk@npm:3.0.0"
-  dependencies:
-    ansi-styles: ^4.1.0
-    supports-color: ^7.1.0
-  checksum: 8e3ddf3981c4da405ddbd7d9c8d91944ddf6e33d6837756979f7840a29272a69a5189ecae0ff84006750d6d1e92368d413335eab4db5476db6e6703a1d1e0505
-  languageName: node
-  linkType: hard
-
 "chalk@npm:^2.0.0":
   version: 2.4.2
   resolution: "chalk@npm:2.4.2"
@@ -2081,15 +2071,6 @@ __metadata:
   version: 3.2.1
   resolution: "cli-spinners@npm:3.2.1"
   checksum: 799603a56ad44fb771ad573718e36bd81a3a5190a1ee4c1df2f59f83d243e500bc3260e5e2ef2a2d64e6baca06a2f0427071d36f44ec1f0547694bcd02192ceb
-  languageName: node
-  linkType: hard
-
-"cli-tableau@npm:2.0.1":
-  version: 2.0.1
-  resolution: "cli-tableau@npm:2.0.1"
-  dependencies:
-    chalk: 3.0.0
-  checksum: fcf6da84395744124562cd294e85bfc8272666c9dccbadc51ef8fa7648dd5ca5f9e49c00eeaa93013ef0b467ae3dab8a3fb342dbd84881146bf66508ce2b5ffc
   languageName: node
   linkType: hard
 
@@ -2998,13 +2979,6 @@ __metadata:
   version: 3.0.0
   resolution: "has-flag@npm:3.0.0"
   checksum: 4a15638b454bf086c8148979aae044dd6e39d63904cd452d970374fa6a87623423da485dfb814e7be882e05c096a7ccf1ebd48e7e7501d0208d8384ff4dea73b
-  languageName: node
-  linkType: hard
-
-"has-flag@npm:^4.0.0":
-  version: 4.0.0
-  resolution: "has-flag@npm:4.0.0"
-  checksum: 261a1357037ead75e338156b1f9452c016a37dcd3283a972a30d9e4a87441ba372c8b81f818cd0fbcd9c0354b4ae7e18b9e1afa1971164aef6d18c2b6095a8ad
   languageName: node
   linkType: hard
 
@@ -4301,7 +4275,7 @@ __metadata:
     "@types/pmx": ./src/@types/pmx
     husky: ^9.1.7
     lint-staged: ^17.6.3
-    pm2: ^7.1.2
+    pm2: ^7.1.4
     pmx: ^1.6.8
     release-it: ^21.1.3
     rimraf: ^6.1.4
@@ -4311,9 +4285,9 @@ __metadata:
   languageName: unknown
   linkType: soft
 
-"pm2@npm:^7.1.2":
-  version: 7.1.2
-  resolution: "pm2@npm:7.1.2"
+"pm2@npm:^7.1.4":
+  version: 7.1.4
+  resolution: "pm2@npm:7.1.4"
   dependencies:
     "@pm2/js-api": 0.8.1
     "@pm2/pm2-version-check": 1.0.4
@@ -4322,7 +4296,6 @@ __metadata:
     ansis: 4.0.0-node10
     anymatch: 3.1.3
     async: 3.2.6
-    cli-tableau: 2.0.1
     commander: 2.15.1
     croner: 4.1.97
     dayjs: 1.11.15
@@ -4340,7 +4313,7 @@ __metadata:
     readdirp: 3.6.0
     semver: 7.7.2
     tx2: 1.0.5
-    ws: 8.21.0
+    ws: 8.23.1
   dependenciesMeta:
     fsevents:
       optional: true
@@ -4349,7 +4322,7 @@ __metadata:
     pm2-dev: bin/pm2-dev
     pm2-docker: bin/pm2-docker
     pm2-runtime: bin/pm2-runtime
-  checksum: 095efde61c32f1799e452941e9a537d621befea899e63286d3b6a2bb19ba106ee05447041a488b615a4b9b7da0546694d25e276cb7a939574536e184fcea5dbe
+  checksum: df6463ca31ad9dc769362bd59568ded80b5f7f63830a0242020210ebf92bc13e0ee7fc64442dd397f1bf79356ef6c59886f849cb999d91e0d1a1c7344a047ac6
   languageName: node
   linkType: hard
 
@@ -5270,15 +5243,6 @@ __metadata:
   languageName: node
   linkType: hard
 
-"supports-color@npm:^7.1.0":
-  version: 7.2.0
-  resolution: "supports-color@npm:7.2.0"
-  dependencies:
-    has-flag: ^4.0.0
-  checksum: 3dda818de06ebbe5b9653e07842d9479f3555ebc77e9a0280caf5a14fb877ffee9ed57007c3b78f5a6324b8dbeec648d9e97a24e2ed9fdb81ddc69ea07100f4a
-  languageName: node
-  linkType: hard
-
 "tar@npm:^6.1.11, tar@npm:^6.1.2":
   version: 6.1.11
   resolution: "tar@npm:6.1.11"
@@ -5671,7 +5635,22 @@ __metadata:
   languageName: node
   linkType: hard
 
-"ws@npm:8.21.0, ws@npm:^8.21.0":
+"ws@npm:8.23.1":
+  version: 8.23.1
+  resolution: "ws@npm:8.23.1"
+  peerDependencies:
+    bufferutil: ^4.0.1
+    utf-8-validate: ">=5.0.2"
+  peerDependenciesMeta:
+    bufferutil:
+      optional: true
+    utf-8-validate:
+      optional: true
+  checksum: 97142c56bdff86fdfd28a253c8e100f3bc0cbdd337948729f3893d071286147943a5c24b512d32e746584d1ba2465852d8f3fa285d1a17732d21c87b73bc51e4
+  languageName: node
+  linkType: hard
+
+"ws@npm:^8.21.0":
   version: 8.21.0
   resolution: "ws@npm:8.21.0"
   peerDependencies:
