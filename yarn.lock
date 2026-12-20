@@ -4259,7 +4259,7 @@ __metadata:
     lint-staged: ^17.7.0
     pm2: ^7.1.4
     pmx: ^1.6.8
-    release-it: ^21.2.0
+    release-it: ^21.3.0
     rimraf: ^6.1.5
     rome: ^12.1.3
     tsup: ^9.0.0
@@ -4481,9 +4481,9 @@ __metadata:
   languageName: node
   linkType: hard
 
-"release-it@npm:^21.2.0":
-  version: 21.2.0
-  resolution: "release-it@npm:21.2.0"
+"release-it@npm:^21.3.0":
+  version: 21.3.0
+  resolution: "release-it@npm:21.3.0"
   dependencies:
     "@inquirer/prompts": 8.8.2
     "@octokit/rest": 22.0.1
@@ -4509,7 +4509,7 @@ __metadata:
     wildcard-match: 5.1.6
   bin:
     release-it: bin/release-it.js
-  checksum: b1954fbf7eab618617559f009253af395476f640a6b4d1d37be77763e5a7bb77df7473dcbdcc18f449805077c0e003cf52f5486633f67a1989213cf8f4027571
+  checksum: 2c535d7d8beacf9ac54af6cc4ae705179a66f538456999da36b52fb511743460fc6e51bd294f0bd09b176492a2cf46c30fe6c3ec9380481af0fcc88791219f4c
   languageName: node
   linkType: hard
 
