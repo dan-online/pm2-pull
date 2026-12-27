@@ -753,10 +753,10 @@ __metadata:
   languageName: node
   linkType: hard
 
-"@isaacs/nonrecursive-glob-match@npm:^1.1.0":
-  version: 1.1.0
-  resolution: "@isaacs/nonrecursive-glob-match@npm:1.1.0"
-  checksum: 6985982c2d84de5af54369b77f973a1829e5e2313749b4438445f5b23bd054d2e84763a32eccc41fd71a1b28327d489df9f5c49d0a35cce853494913d993ae18
+"@isaacs/nonrecursive-glob-match@npm:^1.1.13":
+  version: 1.1.13
+  resolution: "@isaacs/nonrecursive-glob-match@npm:1.1.13"
+  checksum: 04cc5a086bc8acafc01139fbce71df5d7c1e6bcbe78368a7e909ab9e029ba027d8816bddb4e284b25483c1a3272e2ba035bae1ea6281fc6f92dd8d93160e4520
   languageName: node
   linkType: hard
 
@@ -1882,12 +1882,12 @@ __metadata:
   languageName: node
   linkType: hard
 
-"brace-expansion@npm:^5.0.12":
-  version: 5.0.13
-  resolution: "brace-expansion@npm:5.0.13"
+"brace-expansion@npm:^5.1.6":
+  version: 5.1.6
+  resolution: "brace-expansion@npm:5.1.6"
   dependencies:
     balanced-match: ^4.0.2
-  checksum: 49743d9893b83fff58bfcd009399f8741ddd1f2416b4ffa10230041c1d7e9193650be19e4be254bba770703ec5fbac5e8d6e47b411c91d599256e58e52e474cb
+  checksum: f9422d82137ae52f7a53b6eee170d4d844350947726300ef042092a20226521aa704e810d17e2ee9fe8ccee763b8f7fead34f33ed7f1614106e920ab45f55805
   languageName: node
   linkType: hard
 
@@ -2920,13 +2920,13 @@ __metadata:
   languageName: node
   linkType: hard
 
-"glob@npm:^15.0.3":
-  version: 15.0.3
-  resolution: "glob@npm:15.0.3"
+"glob@npm:^15.0.9":
+  version: 15.0.15
+  resolution: "glob@npm:15.0.15"
   dependencies:
-    minimatch: ^11.0.12
-    path-scurry: ^4.1.0
-  checksum: 9d53a2080c092ebc3e5a6b44bfe08e84d41fb4bdafa8cea42ff93a5e5f0cf1fac0408b294cf7fe03e0822b3cf910a078ca63b504a1ffdcae3232ba8f9df35b04
+    minimatch: ^11.0.27
+    path-scurry: ^4.1.6
+  checksum: 7cebc377dde3c82f0de0f6e83c5590aca3020253daa0669775fbb94af3d8ef7652d2464c7eb81254311c04f624fa62ce47a995b0e1dadf4ad91e04951deb7e68
   languageName: node
   linkType: hard
 
@@ -3428,9 +3428,9 @@ __metadata:
   languageName: node
   linkType: hard
 
-"lint-staged@npm:^17.7.0":
-  version: 17.7.0
-  resolution: "lint-staged@npm:17.7.0"
+"lint-staged@npm:^17.7.1":
+  version: 17.7.1
+  resolution: "lint-staged@npm:17.7.1"
   dependencies:
     picomatch: ^4.0.7
     string-argv: ^0.4.0
@@ -3441,7 +3441,7 @@ __metadata:
       optional: true
   bin:
     lint-staged: bin/lint-staged.js
-  checksum: aeb82d725cfa639aa1474c8cd1baef9623f10a48b4daebff64597ed3b6570fca0633dc28f681fc3a808514f832b9c165c448467d03ad910f5293986ba94b5e64
+  checksum: 6e3b04be97a83430e4d3127aa9a04d00bbc4ece4ac0db49c8f54d68cd135566634487741b6d03b8691758394b61868d6bf9f6c4655103a8204996beb27eb44e2
   languageName: node
   linkType: hard
 
@@ -3630,13 +3630,13 @@ __metadata:
   languageName: node
   linkType: hard
 
-"minimatch@npm:^11.0.12":
-  version: 11.0.13
-  resolution: "minimatch@npm:11.0.13"
+"minimatch@npm:^11.0.27":
+  version: 11.0.27
+  resolution: "minimatch@npm:11.0.27"
   dependencies:
-    "@isaacs/nonrecursive-glob-match": ^1.1.0
-    brace-expansion: ^5.0.12
-  checksum: 254ce06890b6aa00aeeaefae088bfc257ef3b7ad61070c7f07344fdfce3297fa57ca8514b7469996cf393664a4bb0ef4215c2795ef634ebe6a7a9f82b2453eb3
+    "@isaacs/nonrecursive-glob-match": ^1.1.13
+    brace-expansion: ^5.1.6
+  checksum: 0364029baf48d533384425f7da591ce15eabe7886778383708d093d894324108f0755527d3aee2fa274a77b72a674a156f4bf0cc0184f7ac56153a4be25d0fea
   languageName: node
   linkType: hard
 
@@ -4142,10 +4142,10 @@ __metadata:
   languageName: node
   linkType: hard
 
-"path-scurry@npm:^4.1.0":
-  version: 4.1.1
-  resolution: "path-scurry@npm:4.1.1"
-  checksum: 6953502a897359afe104ca964e6f3b73f91ae7e7065baadf61bca45c0a441801c8aa6b9a3152b23fbb0bcb9195ea9f14a61428df93d587ce1b13deb58a63d87e
+"path-scurry@npm:^4.1.6":
+  version: 4.1.6
+  resolution: "path-scurry@npm:4.1.6"
+  checksum: 96917786a085277078d0882c580f4a1f02378eb3b65fbc856c8af7ef29b8b688d34c771975c015753401dd63cd55157cf87ac73eb01097ef95f2424148111e8c
   languageName: node
   linkType: hard
 
@@ -4256,11 +4256,11 @@ __metadata:
     "@types/node": ^26.6.12
     "@types/pmx": ./src/@types/pmx
     husky: ^9.1.7
-    lint-staged: ^17.7.0
+    lint-staged: ^17.7.1
     pm2: ^7.1.4
     pmx: ^1.6.8
     release-it: ^21.3.0
-    rimraf: ^6.1.5
+    rimraf: ^6.1.6
     rome: ^12.1.3
     tsup: ^9.0.0
     typescript: ^6.0.3
@@ -4580,15 +4580,15 @@ __metadata:
   languageName: node
   linkType: hard
 
-"rimraf@npm:^6.1.5":
-  version: 6.1.5
-  resolution: "rimraf@npm:6.1.5"
+"rimraf@npm:^6.1.6":
+  version: 6.1.6
+  resolution: "rimraf@npm:6.1.6"
   dependencies:
-    glob: ^15.0.3
+    glob: ^15.0.9
     package-json-from-dist: ^1.0.1
   bin:
     rimraf: dist/esm/bin.mjs
-  checksum: 4aba6663fe5691d4f228f76f35ca5cf1761007c633d3f01b42b6954db59b0fd5a47415f320831426ea2165e0f55c7a2122e9c1ee3b2bce8277a6e9da095aaa85
+  checksum: 8dbabc65bd229941cecfc1569f1e59da17d61c387166668dc67d9c04cd75552fba8d7ea631635a238ca47fc46228d5fba0567ea5d827c920b5c6f1dbacc0aecc
   languageName: node
   linkType: hard
 
